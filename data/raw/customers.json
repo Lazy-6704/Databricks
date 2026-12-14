@@ -1,0 +1,5 @@
+[
+  {"customer_id": "C001", "customer_name": "Asha Rao", "email": "asha@example.com", "country": "IN"},
+  {"customer_id": "C002", "customer_name": "Ben Carter", "email": "ben@example.com", "country": "US"},
+  {"customer_id": "C003", "customer_name": "Maya Chen", "email": "maya@example.com", "country": "SG"}
+]

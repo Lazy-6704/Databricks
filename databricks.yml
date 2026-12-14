@@ -1,0 +1,26 @@
+bundle:
+  name: databricks-multi-format-etl
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    default: main
+  schema:
+    default: etl_demo
+  input_path:
+    description: Volume or DBFS location containing CSV, JSON, and Parquet files
+    default: /Volumes/main/etl_demo/raw
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://<your-workspace>.cloud.databricks.com
+  prod:
+    mode: production
+    workspace:
+      host: https://<your-workspace>.cloud.databricks.com
+      root_path: /Shared/.bundle/${bundle.name}/${bundle.target}
